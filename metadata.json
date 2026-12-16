@@ -1,0 +1,6 @@
+{
+  "name": "TeamFlow",
+  "description": "Academic group project management and faculty mentorship platform. Plan Together. Build Together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
